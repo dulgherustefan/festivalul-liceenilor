@@ -12,32 +12,45 @@
     <main>
       <p class="kicker"><a href="../">Festivalul Liceenilor</a> · aplicația serii</p>
       <h1>Confidențialitate și regulile aplicației</h1>
-      <p>Ultima actualizare: 1 decembrie 2026. Același text e în aplicație, la Info → Confidențialitate și regulile aplicației.</p>
+      <p>Ultima actualizare: 11 decembrie 2026. Același text e în aplicație, la Info → Confidențialitate și reguli.</p>
 
       <h2>Datele tale</h2>
       <section>
         <div>
           <h3>Pe scurt</h3>
           <p>Aplicația nu are cont și nu-ți cere numele real, numărul de telefon sau e-mailul.</p>
-          <p>Nu există server. Ce scrii stă pe telefonul tău și pe telefoanele celor cărora le scrii.</p>
-          <p>Fără reclame, fără statistici de folosire, fără localizare.</p>
+          <p>Nu există un server al nostru. Ce scrii stă pe telefonul tău și pe telefoanele celor cărora le scrii.</p>
+          <p>Fără reclame și fără statistici de folosire.</p>
+          <p>Poziția ta pleacă doar spre un prieten, când acceptați amândoi să vă căutați, și doar cât durează căutarea.</p>
         </div>
         <div>
           <h3>Ce rămâne pe telefon</h3>
           <p>Numele ales de tine, prietenii, conversațiile, rapoartele trimise și anunțurile primite.</p>
           <p>Sunt păstrate criptat, cu o cheie pe care o ține telefonul și care nu pleacă de pe el.</p>
+          <p>Numărul unui părinte, dacă îl scrii la Ajutor, la „Părinții”. Nu pleacă de pe telefon decât în SMS-urile pe care le trimiți tu, din aplicația ta de mesaje.</p>
         </div>
         <div>
           <h3>Ce pleacă prin Bluetooth</h3>
           <p>Mesajele către prieteni, criptate pentru prietenul tău. Telefoanele prin care trec le duc mai departe fără să le poată citi.</p>
           <p>Rapoartele, criptate pentru organizatori: categoria, locul și textul scrise de tine. Numele tău din aplicație pleacă doar dacă alegi „Organizatorii pot veni la mine”.</p>
           <p>Când raportezi un mesaj din chat, organizatorii primesc textul acelui mesaj.</p>
-          <p>Numele ajunge doar la prietenii pe care i-ai adăugat față în față și, dacă alegi asta într-un raport, la organizatori.</p>
+          <p>Numele ajunge doar la prietenii pe care i-ai adăugat față în față sau cu codul scurt trimis de tine și, dacă alegi asta într-un raport, la organizatori.</p>
           <p>Telefoanele din jur văd că e aproape un telefon cu aplicația, nu și al cui e. Identificatorul din semnal se schimbă de mai multe ori pe oră.</p>
         </div>
         <div>
+          <h3>Când vă căutați cu un prieten</h3>
+          <p>Căutarea pornește doar dacă acceptați amândoi și ține câteva minute: 15, dacă nu alegeți altfel, cel mult o oră. Oricare dintre voi o poate opri oricând.</p>
+          <p>Cât ține, telefoanele voastre își trimit, criptat doar pentru celălalt: poziția din GPS, dacă ai permis localizarea și ai busola deschisă, cât de tare se aud prin Bluetooth și, pe iPhone-urile care pot, datele pentru măsurarea distanței.</p>
+          <p>Telefoanele prin care trec le duc mai departe fără să le poată citi. Nimic din căutare nu se scrie pe telefon: la final sau când aplicația repornește, se uită tot.</p>
+        </div>
+        <div>
           <h3>Internet</h3>
-          <p>Rețeaua dintre telefoane nu folosește internetul.</p>
+          <p>Rețeaua dintre telefoane merge și fără internet.</p>
+          <p>Când ai internet, mesajele către prieteni pleacă și prin servere publice Nostr, pe lângă Bluetooth, iar primul drum care ajunge câștigă. Tot așa pleacă „Ajuns” și „Văzut” și codurile de prietenie pe care le scanezi sau le scrii.</p>
+          <p>Pe server ajunge doar un pachet criptat pentru prietenul tău. Fiecare e semnat cu o cheie folosită o singură dată, iar adresa la care stă se schimbă în fiecare zi: serverele nu pot citi mesajele și nu pot lega două mesaje de același om.</p>
+          <p>Serverele șterg pachetele după 3 ore. Ca orice site, văd adresa de internet a telefonului tău.</p>
+          <p>Rapoartele, căutarea unui prieten, poziția și anunțurile nu pleacă niciodată pe internet.</p>
+          <p>Poți opri asta din Setări, la „Mesaje prin internet”. Atunci totul merge doar prin Bluetooth.</p>
           <p>Când ai conexiune, aplicația poate descărca programul actualizat de pe pagina organizatorilor. Cererea merge la GitHub, care găzduiește pagina. Nu conține nimic despre tine, dar GitHub vede adresa de internet, ca orice site.</p>
         </div>
         <div>
@@ -45,7 +58,9 @@
           <p>Bluetooth: pentru rețeaua dintre telefoane.</p>
           <p>Cameră: doar ca să citească un cod QR. Aplicația nu face și nu păstrează poze.</p>
           <p>Notificări: le creează telefonul tău când sosește ceva. Nu trec prin niciun server.</p>
-          <p>Localizare: pe versiunea ta de Android, sistemul o cere pentru orice căutare prin Bluetooth. Aplicația nu îți citește poziția.</p>
+          <p>Localizare: doar pentru busolă, cât timp e deschisă și vă căutați. Pe unele versiuni de Android, sistemul cere localizarea și pentru orice căutare prin Bluetooth.</p>
+          <p>Senzorii de mișcare: busola și „Arată personalului” îi folosesc ca să știe cum ții telefonul. Nu se înregistrează nimic.</p>
+          <p>Interacțiune în apropiere: pe iPhone-urile care pot, măsoară distanța și direcția până la iPhone-ul prietenului, doar cât vă căutați.</p>
         </div>
         <div>
           <h3>Cine citește rapoartele</h3>
@@ -80,33 +95,48 @@
         <div>
           <h3>In short</h3>
           <p>The app has no accounts and does not ask for your real name, phone number or e-mail.</p>
-          <p>There is no server. What you write stays on your phone and on the phones of the people you write to.</p>
-          <p>No ads, no usage statistics, no location.</p>
+          <p>There is no server of ours. What you write stays on your phone and on the phones of the people you write to.</p>
+          <p>No ads and no usage statistics.</p>
+          <p>Your position goes only to a friend, when you both agree to look for each other, and only while the search lasts.</p>
         </div>
         <div>
           <h3>What stays on the phone</h3>
           <p>The name you chose, your friends, conversations, the reports you sent and the announcements you received.</p>
           <p>They are stored encrypted, with a key the phone keeps and that never leaves it.</p>
+          <p>A parent's phone number, if you enter it in Help, under “Parents”. It leaves the phone only in the text messages you send yourself, from your own messaging app.</p>
         </div>
         <div>
           <h3>What travels over Bluetooth</h3>
           <p>Messages to friends, encrypted for your friend. Phones they pass through carry them on without being able to read them.</p>
           <p>Reports, encrypted for the organisers: the category, place and text you wrote. Your in-app name is sent only if you choose “Organisers may come to me”.</p>
           <p>When you report a chat message, the organisers receive the text of that message.</p>
-          <p>Your name reaches only the friends you added face to face and, if you choose so in a report, the organisers.</p>
+          <p>Your name reaches only the friends you added face to face or with a short code you sent and, if you choose so in a report, the organisers.</p>
           <p>Nearby phones can tell that a phone with the app is close, not whose it is. The identifier in the signal changes several times an hour.</p>
         </div>
         <div>
+          <h3>When you look for a friend</h3>
+          <p>The search starts only if you both accept, and it lasts a few minutes: 15 unless you choose otherwise, one hour at most. Either of you can stop it at any time.</p>
+          <p>While it lasts, your phones send each other, encrypted for the other one only: your GPS position, if you allowed location and have the compass open, how strongly they hear each other over Bluetooth and, on iPhones that support it, the data for measuring the distance.</p>
+          <p>Phones these pass through carry them on without being able to read them. Nothing from the search is written to the phone: when it ends or the app restarts, all of it is forgotten.</p>
+        </div>
+        <div>
           <h3>Internet</h3>
-          <p>The network between phones does not use the internet.</p>
-          <p>When you are online, the app may download the updated programme from the organisers' page. The request says nothing about you.</p>
+          <p>The network between phones also works without internet.</p>
+          <p>When you are online, messages to friends also go through public Nostr servers, besides Bluetooth, and whichever route arrives first wins. “Delivered” and “Seen” and the friend codes you scan or type go the same way.</p>
+          <p>A server receives only a package encrypted for your friend. Each one is signed with a key used only once, and the address it is stored under changes every day: the servers cannot read the messages or tell that two messages come from the same person.</p>
+          <p>The servers delete the packages after 3 hours. Like any website, they see your phone's internet address.</p>
+          <p>Reports, searching for a friend, your position and announcements never go over the internet.</p>
+          <p>You can turn this off in Settings, under “Messages over the internet”. Then everything goes over Bluetooth only.</p>
+          <p>When you are online, the app may download the updated programme from the organisers' page. The request goes to GitHub, which hosts the page. It says nothing about you, but GitHub sees your internet address, like any website.</p>
         </div>
         <div>
           <h3>Permissions</h3>
           <p>Bluetooth: for the network between phones.</p>
           <p>Camera: only to read a QR code. The app does not take or keep photos.</p>
           <p>Notifications: your phone creates them when something arrives. They go through no server.</p>
-          <p>Location: on some Android versions the system requires it for any Bluetooth scan. The app does not read your position.</p>
+          <p>Location: only for the compass, while it is open and you are looking for each other. On some Android versions the system also requires it for any Bluetooth scan.</p>
+          <p>Motion sensors: the compass and “Show staff” use them to know how you are holding the phone. Nothing is recorded.</p>
+          <p>Nearby Interaction: on iPhones that support it, it measures the distance and direction to your friend's iPhone, only while you are looking for each other.</p>
         </div>
         <div>
           <h3>Who reads reports</h3>
